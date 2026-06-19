@@ -63,7 +63,7 @@ An option for `NewKey` and `FromLabelTag` that binds an authorization value to t
 On Linux the value is set on the key when it is created with `useBiometrics` and is then
 required to sign with it. It is ignored on macOS.
 
-3. `Enumerate(tag string) ([]EnumeratedKey, error)`
+4. `Enumerate(tag string) ([]EnumeratedKey, error)`
 This function returns an `EnumeratedKey` for every key held in the secure hardware that
 carries the given tag. Each embeds a `Key` (with the public key populated) and a `Created`
 time, which is the zero time on platforms that do not record it. On macOS the query is
